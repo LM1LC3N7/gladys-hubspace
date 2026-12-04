@@ -10,6 +10,12 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Declared for the United States and Canada only (`countries: ["US", "CA"]`):
+  the Gladys catalog of an instance located elsewhere no longer lists it in its
+  browse views (the search still finds it). Requires Gladys 5.3.0 or later.
+
 ## [0.1.3] - 2026-12-03
 
 ### Security
