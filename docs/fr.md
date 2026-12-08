@@ -160,3 +160,5 @@ de code, la fin d'une pause 429 et d'une pause 403, et un arrêt
 attendu, session refusée et son prochain essai) lié à une empreinte salée de
 l'e-mail et du mot de passe. Ni l'e-mail ni le mot de passe. Rien n'est envoyé ailleurs
 qu'à Hubspace et Afero.
+
+Hubspace et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Hubspace, Home Depot ni Afero, ni approuvée par eux.

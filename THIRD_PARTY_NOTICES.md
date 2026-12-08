@@ -62,3 +62,5 @@ SOFTWARE.
 - [Hubspace-Homeassistant](https://github.com/jdeath/Hubspace-Homeassistant)
   (jdeath, MIT): the Home Assistant integration built on aioafero, read for
   the device types it shows and its sign-in steps (the code by e-mail).
+
+Hubspace and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hubspace, Home Depot or Afero.

@@ -75,6 +75,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- 2026-12-08 — Logo: not taken (introuvable); hubspace.com is an unrelated UK company and the official site (hubspaceconnect.com, redirected to https://www.homedepot.com/Hubspace) answers 403 / an error page to every download, so neither a logo nor the legal holder could be read: notice worded with 'their respective owner' (to retry later).
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and the `docker_image` tag (`ghcr.io/lm1lc3n7/gladys-hubspace:0.1.0`);
   the first patch release gives 0.1.1. `test/manifest.test.js` checks the

@@ -8,6 +8,10 @@ Describe each change under `## [Unreleased]` as you make it. The Release
 workflow moves that section under the version it ships, and the section becomes
 the notes of the version's GitHub Release.
 
+### Changed
+
+- Trademark notice for Hubspace (no logo on the cover: the official site could not be read)
+
 ## [Unreleased]
 
 ## [0.1.3] - 2026-12-03

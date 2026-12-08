@@ -146,3 +146,5 @@ stop (refused credentials, unknown sign-in page, session expired, code
 awaited, session refused and its next try) tied to a salted fingerprint of
 the e-mail and password. Neither the e-mail nor the
 password. Nothing is sent anywhere but to Hubspace and Afero.
+
+Hubspace and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Hubspace, Home Depot or Afero.
